@@ -13,7 +13,10 @@ Full demo video: [docs/freeglyph-demo.mp4](docs/freeglyph-demo.mp4)
 
 ## Run
 
-Windows: double-click **`run.bat`**. The first run creates a private Python
+Windows, no Python needed: download **`FreeGlyph.exe`** from the
+[latest release](https://github.com/bootdsc/FreeGlyph/releases/latest) and run it.
+
+From source on Windows: double-click **`run.bat`**. The first run creates a private Python
 environment in `%LOCALAPPDATA%\FreeGlyph\venv` and installs the three
 dependencies (about a minute); after that it starts straight away.
 
@@ -126,6 +129,13 @@ python tools/make_demo_video.py [out.mp4]
 ```
 
 re-records the demo video from the real app (needs `ffmpeg` on the PATH).
+
+```
+pip install pyinstaller
+python tools/build_exe.py
+```
+
+builds the standalone `dist/FreeGlyph.exe`.
 
 Layout: `freeglyph/model.py` (data), `geometry.py` (cells → outlines),
 `presets.py` + `starter.py` (sets and starter alphabets), `export.py`

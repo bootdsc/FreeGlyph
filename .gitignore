@@ -5,3 +5,5 @@ venv/
 *.ttf
 *.otf
 /out/
+build/
+dist/
